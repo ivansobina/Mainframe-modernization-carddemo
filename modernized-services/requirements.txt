@@ -1,0 +1,8 @@
+# Core dependencies (no external packages required for basic functionality)
+# The services are designed to work with Python standard library only
+
+# Optional dependencies for REST API functionality
+# Uncomment to enable FastAPI-based REST endpoints
+# fastapi>=0.100.0
+# uvicorn>=0.23.0
+# pydantic>=2.0.0
